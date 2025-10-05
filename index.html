@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VerdeModa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Italiana&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navigator">
+            <div class="navigator__wrapper">
+                <div class="navigator__row">
+                    <!-- <div class="navigator__nombre">VerdeModa</div> -->
+                    <a class="navbar-brand" href="#">
+                        <img src="./assets/img/logo.png" alt="logo" width="150" height="auto">
+                    </a>
+                    <!-- Hamburguesa -->
+                    <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+                    <label for="menu-toggle" class="menu-icon">&#9776;</label>
+                </div>
+
+
+                <!-- Menú (incluye enlaces y carrito) -->
+                <div class="navigator__menu">
+                    <a href="#" class="menu__enlace--active">Home</a>
+                    <a href="#catalogo" class="menu__enlace">Catálogo</a>
+                    <a href="#form" class="menu__enlace">Contacto</a>
+                    <div class="navigator__carrito">
+                        <button type="button">
+                            <span class="material-symbols-outlined">shopping_cart</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SECCION HERO -->
+    <section class="hero">
+        <div class="hero__text">
+            <h1 class="hero__h1">VerdeModa</h1>
+            <h2 class="hero__h2">Tu ropa ecológica</h2>
+        </div>
+    </section>
+
+    <!-- SECCION CATALOGO -->
+    <section class="catalogo" id="catalogo">
+        <div class="catalogo__filtro">
+            <label class="catalogo__label" for="opciones">
+                Selecciona una categoría
+            </label>
+            <select class="catalogo__select" name="" id="opciones">
+                <option value="todos">Todos</option>
+                <option value="vestuario">Vestuario</option>
+                <option value="accesorios">Accesorios</option>
+            </select>
+        </div>
+        <div class="catalogo__productos">
+            <div class="catalogo__card vestuario">
+                <img src="./assets/img/sueter.jpg" alt="nutricion">
+                <h2 class="card__descripcion__p">
+                    Sueter de lana
+                </h2>
+                <p class="card__talla__p">
+                    Tallas SM M L
+                </p>
+                <p>
+                    <button class="card__button" type="button">Comprar</button>
+
+                </p>
+            </div>
+
+            <div class="catalogo__card accesorios">
+
+                <img src="./assets/img/gafas.jpg" alt="nutricion">
+                <h2 class="card__descripcion__p">
+                    Gafas de sol
+                </h2>
+                <p class="card__talla__p">
+                    Tallas S M L XL
+                </p>
+                <p>
+                    <button class="card__button" type="button">Comprar</button>
+
+                </p>
+            </div>
+
+            <div class="catalogo__card vestuario">
+
+                <img src="./assets/img/zapatos.jpg" alt="nutricion">
+                <h2 class="card__descripcion__p">
+                    Zapatos de mujer
+                </h2>
+                <p class="card__talla__p">
+                    Tallas 34 36 38 40
+                </p>
+                <p>
+                    <button class="card__button" type="button">Comprar</button>
+
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SECCION ARTICULO -->
+    <section class="articulo">
+        <div class="articulo__titulo">
+            <h2>ARTÍCULOS</h2>
+            <article class="articulo__contenido">
+                <div class="articulo__parrafo">
+                    <p>En Chile, la moda sostenible y ecológica está creciendo rápidamente. Marcas nacionales se dedican
+                        a crear ropa con materiales naturales, artesanías locales y prácticas responsables con el medio
+                        ambiente, promoviendo moda ética y sustentable con un impacto positivo.</p> <br>
+                    <p>La industria de la moda, sin embargo, enfrenta serios desafíos, incluida la contaminación y la
+                        sobreproducción. Si bien adquirir ropa de segunda mano es más sostenible que comprar moda rápida
+                        nueva, no es la solución, ya que gran parte de esa ropa proviene de industrias que no son
+                        conscientes de su impacto. La clave está en elegir de manera consciente y reducir el consumo.
+                    </p>
+                </div>
+                <div class="articulo__imagen">
+                    <img src="./assets/img/branding_fondo.jpg" alt="">
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <div class="wrapper">
+        <section class="form" id="form">
+            <div class="container">
+                <div class="form__title">
+                    <h2>Contáctanos</h2>
+                </div>
+                <!-- <div class="form__subtitle">Para mayor información</div> -->
+                <div class="form__content">
+                    <form action="">
+                        <div class="form__item">
+                            <label class="item__label" for="name">Nombre</label>
+                            <input class="form__input" type="text" id="name" placeholder="Maria Vargas">
+                        </div>
+                        <div class="form__item">
+                            <label class="item__label" for="mail">Correo</label>
+                            <input class="form__input" type="text" id="mail" placeholder="mariavargas@gmail.com">
+                        </div>
+                        <div class="form__item">
+                            <textarea class="form__textarea" name="" id="" cols="30" rows="10"></textarea>
+                        </div>
+                        <div class="form__item">
+                            <button class="form__button">Enviar</button>
+                        </div>
+                    </form>
+                </div>
+        </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer__item">
+            <p>&copy All rigths reserved</p>
+        </div>
+
+        <div class="footer__item">
+            <ul class="footer__list footer__list--right">
+                <li class="footer__list__item">Instagram</li>
+                <li class="footer__list__item">Facebook</li>
+                <li class="footer__list__item">Twitter</li>
+            </ul>
+        </div>
+    </footer>
+
+
+
+    <script src="./assets/js/scripts.js"></script>
+</body>
+
+</html>

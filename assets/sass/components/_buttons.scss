@@ -1,0 +1,16 @@
+@use '../abstracts/variables' as v;
+
+.card__button,
+.form__button {
+  background-color: v.$color-primario;
+  border: none;
+  border-color: v.$color-secundario;
+  border-radius: 5px;
+  padding: 0.6em;
+  margin: 0.3em;
+
+  &:hover {
+    color: v.$color-tercero;
+    background-color: v.$color-logo;
+  }
+}

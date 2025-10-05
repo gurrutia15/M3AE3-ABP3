@@ -1,0 +1,42 @@
+@use '../abstracts/variables' as v;
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 80vh;
+  padding: 2rem;
+  color: v.$color-tercero;
+  background-image: v.$fondo-image;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+
+  &__h1 {
+    color: v.$color-logo;
+    font-size: clamp(2rem, 8vw, 7rem);
+    font-weight: bold;
+    font-style: italic;
+    font-family: v.$fuente-logo;
+    text-shadow:
+      -1px -1px 0 v.$color-primario,
+      1px -1px 0 v.$color-primario,
+      -1px 1px 0 v.$color-primario,
+      1px 1px 0 v.$color-primario;
+  }
+
+  &__h2 {
+    color: v.$color-tercero;
+    font-size: clamp(1rem, 4vw, 2rem);
+    font-weight: bold;
+    font-style: italic;
+    font-family: v.$fuente-logo;
+    text-shadow:
+      -1px 2px 0 v.$color-primario,
+      1px 2px 0 v.$color-primario,
+      -1px 1px 0 v.$color-primario,
+      1px 1px 0 v.$color-primario;
+  }
+}

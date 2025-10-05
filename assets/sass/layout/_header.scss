@@ -1,0 +1,89 @@
+@use '../abstracts/variables' as v;
+
+.navigator {
+  background-color: v.$color-primario;
+  padding: 15px 25px;
+
+  &__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+  }
+
+  &__menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 25px;
+    margin-top: 0;
+    width: auto;
+  }
+
+  &__carrito button {
+    background-color: v.$color-primario;
+    border: 1px solid v.$color-secundario;
+    color: v.$color-tercero;
+    border-radius: 5px;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+  }
+}
+
+// Hamburguesa
+.menu-toggle {
+  display: none;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: v.$color-tercero;
+  line-height: 1;
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .navigator {
+    &__wrapper {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    &__row {
+      width: 100%;
+    }
+
+    .menu-icon {
+      display: block;
+      margin-left: auto;
+    }
+
+    &__menu {
+      display: none;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      gap: 15px;
+      margin-top: 10px;
+
+      // ✅ Esta es la clave: clase .activo desde JS
+      &.activo {
+        display: flex;
+      }
+    }
+
+    &__carrito {
+      margin-top: 5px;
+    }
+  }
+}

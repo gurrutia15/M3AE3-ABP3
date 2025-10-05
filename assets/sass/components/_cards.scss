@@ -1,0 +1,35 @@
+@use '../abstracts/variables' as v;
+
+.catalogo__card {
+  flex: 1 1 calc(33% - 1.5rem);
+  max-width: calc(33% - 1.5rem);
+  text-align: center;
+  border: solid 1px v.$color-borde;
+  background-color: v.$color-fondo;
+  box-shadow: 2px 4px v.$color-shadow;
+  border-radius: 5px;
+  padding: 1rem;
+  box-sizing: border-box;
+  transition: transform 0.2s ease;
+
+  &:hover {
+    transform: scale(1.02);
+  }
+
+  img {
+    border-radius: 5px;
+    margin-bottom: 1rem;
+  }
+}
+
+.card {
+  &__descripcion__p {
+    font-size: 1.5rem;
+  }
+
+  &__talla__p {
+    font-size: 1rem;
+    padding: 0.5rem 0;
+  }
+
+}

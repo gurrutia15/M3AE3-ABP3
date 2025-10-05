@@ -1,0 +1,41 @@
+@use '../abstracts/variables' as v;
+
+.form {
+  background-color: v.$color-tercero;
+  padding: 3rem;
+  color: v.$color-text;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  &__title {
+    font-family: v.$fuente-logo;
+    font-size: 1.1rem;
+    background: v.$color-tercero;
+    border-radius: 50px;
+    padding: 0;
+    margin: 0;
+    line-height: 0;
+    width: 500px;
+  }
+
+  &__content {
+    color: v.$color-text;
+    background-color: v.$color-fondo;
+    border-color: v.$color-borde;
+    padding: 3em 8em;
+    margin: 2em 0;
+    border-radius: 45px;
+    box-shadow: 2px 2px 2px 1px v.$color-shadow;
+  }
+}
+
+.form__input,
+.form__textarea {
+  border: none;
+  border-radius: 5px;
+  padding: 0.9em;
+  margin: 0.3em;
+}

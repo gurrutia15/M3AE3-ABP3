@@ -1,0 +1,9 @@
+@use '../abstracts/variables' as v;
+
+h1, h2, h3 {
+  font-family: v.$fuente-logo;
+}
+
+p {
+  margin-bottom: 1rem;
+}
