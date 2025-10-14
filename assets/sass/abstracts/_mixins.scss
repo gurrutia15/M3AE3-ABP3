@@ -1,0 +1,43 @@
+// abstracts/_mixins.scss
+@use 'variables' as v; // ← Importa las variables desde la misma carpeta
+
+/// Espaciado reutilizable
+@mixin spacing($property, $values...) {
+  #{$property}: $values;
+}
+
+/// Transición suave
+@mixin transition($property: all, $duration: 0.3s) {
+  transition: #{$property} #{$duration} ease;
+}
+
+/// Botón personalizado
+@mixin custom-button($bg, $border, $hover-bg) {
+  background-color: $bg;
+  border: 2px solid $border;
+  border-radius: 25px;
+  padding: 10px 20px;
+  margin: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  @include transition(background-color);
+  &:hover {
+    background-color: $hover-bg;
+    transform: scale(1.05);
+  }
+}
+
+/// Tarjeta de producto
+@mixin product-card($border-color, $shadow-color) {
+  border: 1px solid $border-color;
+  background-color: v.$color-fondo; // ← Ahora sí funciona
+  border-radius: 5px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba($shadow-color, 0.3);
+  @include transition(transform);
+  &:hover {
+    transform: scale(1.02);
+  }
+}
